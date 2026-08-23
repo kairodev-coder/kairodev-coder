@@ -14,10 +14,10 @@ I’m a developer with around four years of experience building Minecraft plugin
 
 ## Featured Projects
 
-* [KairoNexus](https://github.com/kairodev-coder/KairoNexus) — Kotlin social and network platform
-* [KairoAuctions](https://github.com/kairodev-coder/KairoAuctions) — Advanced auction-house plugin
-* [KairoQuests](https://github.com/kairodev-coder/KairoQuests) — Configurable Kotlin quest system
-* [KairoWaypoints](https://github.com/kairodev-coder/KairoWaypoints) — Fabric waypoint and navigation mod
+* [KairoNexus](https://github.com/kairodev-coder/KairoNexus) - Kotlin social and network platform
+* [KairoAuctions](https://github.com/kairodev-coder/KairoAuctions) - Advanced auction-house plugin
+* [KairoQuests](https://github.com/kairodev-coder/KairoQuests) - Configurable Kotlin quest system
+* [KairoWaypoints](https://github.com/kairodev-coder/KairoWaypoints) - Fabric waypoint and navigation mod
 
 ## Availability
 
